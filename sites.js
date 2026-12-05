@@ -9,7 +9,7 @@
    ========================================================= */
 window.SITES = [
   {
-    url: "https://sudc1.github.io/hub/ai-study/",
+    url: "https://sudc1.github.io/github.io-hub-ai-study/",
     title: "장안 AI 활용 학습실",
     category: "교육",
     status: "운영",
